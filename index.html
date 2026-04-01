@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRAPE — Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* ── Category cards with real images ── */
+    .cat-card {
+      background-size: cover;
+      background-position: center top;
+      background-repeat: no-repeat;
+    }
+
+    .cat-card.men {
+      background-image:
+        linear-gradient(to bottom, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.55) 100%),
+        url('https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600&q=80');
+    }
+
+    .cat-card.women {
+      background-image:
+        linear-gradient(to bottom, rgba(0,0,0,0.10) 0%, rgba(0,0,0,0.55) 100%),
+        url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80');
+    }
+
+    .cat-card.kids {
+      background-image:
+        linear-gradient(to bottom, rgba(0,0,0,0.10) 0%, rgba(0,0,0,0.50) 100%),
+        url('https://images.unsplash.com/photo-1522771930-78848d9293e8?w=600&q=80');
+    }
+
+    /* ── Featured product images ── */
+    .card-img {
+      background-size: cover;
+      background-position: center top;
+      background-repeat: no-repeat;
+    }
+
+    .card-img.c1 {
+      /* Linen Blazer — men's smart casual */
+      background-image: url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600&auto=format&fit=crop"');
+    }
+
+    .card-img.c2 {
+      /* Floral Midi Dress — women's summer */
+      background-image: url('https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500&q=80');
+    }
+
+    .card-img.c3 {
+      /* Classic Chinos — men's trousers */
+      background-image: url('https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=500&q=80');
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">DRAPE</div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="grab">
+    <div class="grab-text">
+      <p class="tag">New Arrivals 2026</p>
+      <h1>Wear What<br><em>Moves</em> You</h1>
+      <p class="sub">Curated collections for the modern wardrobe.</p>
+      <a href="shop.html" class="btn">Shop Now</a>
+    </div>
+    <div class="grab-img">
+      <div class="img-block"></div>
+    </div>
+  </header>
+
+  <section class="categories">
+    <h2>Browse by Category</h2>
+    <div class="cat-grid">
+      <a href="shop.html" class="cat-card men">
+        <span>Men</span>
+      </a>
+      <a href="shop.html" class="cat-card women">
+        <span>Women</span>
+      </a>
+      <a href="shop.html" class="cat-card kids">
+        <span>Kids</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="featured">
+    <h2>Featured Picks</h2>
+    <div class="product-grid">
+      <div class="card">
+        <div class="card-img c1"></div>
+        <div class="card-info">
+          <p class="name">Linen Blazer</p>
+          <p class="price">₹2,499</p>
+        </div>
+        <a href="shop.html" class="btn-sm">View</a>
+      </div>
+      <div class="card">
+        <div class="card-img c2"></div>
+        <div class="card-info">
+          <p class="name">Floral Midi Dress</p>
+          <p class="price">₹1,899</p>
+        </div>
+        <a href="shop.html" class="btn-sm">View</a>
+      </div>
+      <div class="card">
+        <div class="card-img c3"></div>
+        <div class="card-info">
+          <p class="name">Classic Chinos</p>
+          <p class="price">₹1,299</p>
+        </div>
+        <a href="shop.html" class="btn-sm">View</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 DRAPE Fashion. All rights reserved.</p>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
